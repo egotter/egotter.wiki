@@ -4,7 +4,7 @@
 ```
 
 ```
-# certbot-auto certonly --webroot -w [public root dir] -d egotter.com --email [email] --debug
+# certbot certonly --webroot -w [public root dir] -d egotter.com --email [email] --debug
 ```
 
 - [Install certbot-auto](https://qiita.com/MashMorgan/items/56498f276c54406b1928)
