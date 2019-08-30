@@ -1,9 +1,9 @@
-Install ruby 2.5.3:
+Install ruby 2.5.6:
 
 ```
-wget http://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.3.tar.gz
-tar xvfz ruby-2.5.3.tar.gz
-cd ruby-2.5.3
+wget http://cache.ruby-lang.org/pub/ruby/2.5/ruby-2.5.6.tar.gz
+tar xvfz ruby-2.5.6.tar.gz
+cd ruby-2.5.6
 ./configure && make && sudo make install
 ```
 
