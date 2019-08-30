@@ -12,3 +12,11 @@ Install bundler:
 ```
 sudo gem install bundler --no-ri --no-rdoc -v 1.17.3
 ```
+
+If something happens, run this command.
+
+```
+head -n1 $(which bundle)
+```
+
+https://github.com/bundler/bundler/issues/4260
