@@ -10,5 +10,5 @@ cd ruby-2.5.6
 Install bundler:
 
 ```
-gem install bundler --no-ri --no-rdoc -v 1.17.3
+sudo gem install bundler --no-ri --no-rdoc -v 1.17.3
 ```
