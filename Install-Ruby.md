@@ -20,3 +20,9 @@ head -n1 $(which bundle)
 ```
 
 https://github.com/bundler/bundler/issues/4260
+
+Install gems:
+
+```
+bundle install --path .bundle --without test development
+```
