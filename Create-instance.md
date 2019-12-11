@@ -1,5 +1,6 @@
 ```
 # Update .env
+# Update config/puma.rb
 sudo rm -rf /var/tmp/aws-mon/*
 sudo service nginx restart
 sudo service puma restart
