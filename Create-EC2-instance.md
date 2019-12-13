@@ -9,4 +9,5 @@ sudo service puma restart
 
 # Update a dashboard of CloudWatch
 # Update sitemap.xml.gz
+# Update .bashrc
 ```
