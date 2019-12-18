@@ -4,7 +4,7 @@
 # Update config/puma.rb
 
 sudo rm -rf /var/tmp/aws-mon/*
-bundle exec rake assets:sync:download
+RAILS_ENV=production bundle exec rake assets:sync:download
 sudo service nginx restart
 sudo service puma restart
 
