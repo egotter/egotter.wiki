@@ -4,7 +4,14 @@
 ```
 
 ```
-# certbot certonly --webroot -w [public root dir] -d egotter.com --email [email] --debug
+# certbot-auto certonly --webroot -w /var/egotter/public -d egotter.com --email [email] --debug
+```
+
+## ImportError: No module named cryptography
+
+```
+pip install -U pip virtualenv cryptography
+rm -rf /opt/eff.org/certbot/
 ```
 
 - [Install certbot-auto](https://qiita.com/MashMorgan/items/56498f276c54406b1928)
