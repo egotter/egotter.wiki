@@ -1,6 +1,9 @@
 ```
 # curl https://dl.eff.org/certbot-auto -o /usr/bin/certbot-auto
 # chmod 700 /usr/bin/certbot-auto
+
+# Amazon Linux 2
+# https://qiita.com/MysteriousMonkey/items/f26316447c1ff390ce21
 ```
 
 ```
