@@ -4,6 +4,8 @@ cd app_name
 heroku run rake errbit:bootstrap
 
 # Copy email and password
+
+heroku logs -t 
 ```
 
 Add a new app on UI
