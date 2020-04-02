@@ -1,4 +1,4 @@
-** Run this script on web instances**
+**NOTICE: Run this script on web instances**
 
 ```
 # curl https://dl.eff.org/certbot-auto -o /usr/bin/certbot-auto
