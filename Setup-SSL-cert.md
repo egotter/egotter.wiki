@@ -1,5 +1,6 @@
+** Run this script on web instances**
+
 ```
-# Run this script on web instances
 # curl https://dl.eff.org/certbot-auto -o /usr/bin/certbot-auto
 # chmod 700 /usr/bin/certbot-auto
 
