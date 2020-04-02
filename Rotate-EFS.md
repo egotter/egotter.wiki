@@ -1,0 +1,4 @@
+- Create a new file system
+- Update a template to launch instances
+- Mount EFS on batch instances
+- Rotate web instances
