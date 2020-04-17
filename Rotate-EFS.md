@@ -3,6 +3,7 @@
 - Update a template to launch instances <- Don't remove old entry
 - Rotate web instances
 - Update database record
+- Update crontab
 
 ```
 efsid=fs-0000
