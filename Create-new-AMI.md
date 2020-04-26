@@ -1,0 +1,26 @@
+```
+sudo yum update -y
+sudo yum clean all
+
+# Install apps
+
+sudo cp /dev/null /var/log/cloud-init-output.log
+sudo rm -rf /var/log/amazon/ssm/*
+sudo rm -rf /var/lib/cloud/instances/*
+
+sudo rm -rf /var/log/nginx/access.log-*
+sudo rm -rf /var/log/nginx/error.log-*
+sudo cp /dev/null /var/log/nginx/access.log
+sudo cp /dev/null /var/log/nginx/error.log
+
+rm log/*
+rm -rf tmp/cache
+sudo rm tmp/pids/*
+
+git pull origin master
+bundle install --path .bundle --without test development
+bundle clean
+RAILS_ENV=production bundle exec rake assets:precompile assets:sync:download
+
+# Cleanup /etc/fstab
+```
