@@ -1,0 +1,39 @@
+## GlobalTotalDirectMessageSentFlag
+
+えごったーからDMを送ったIDのリスト。Webhookイベントがあったものをすべて含む
+
+## GlobalTotalDirectMessageReceivedFlag
+
+えごったーへDMを送ったIDのリスト。Webhookイベントがあったものをすべて含む
+
+## GlobalDirectMessageSentFlag
+
+えごったーからDMを送ったIDのリスト。API経由でないと判断したもののみをカウント（= APIを消費しない数）
+
+## GlobalDirectMessageReceivedFlag
+
+えごったーへDMを送ったIDのリスト。API経由でないと判断したもののみをカウント（= APIを消費しない数）
+
+## GlobalSendDirectMessageCount
+
+DMをAPIで送った数。APIの制限は15000回/日。ただし、相手からのDM受信が事前にあった場合はカウントされない
+
+## GlobalActiveSendDirectMessageCount
+
+DMをAPIで送った数のうち、相手からのDM受け取りがないまま送った数。集計が正しければ15000回/日で制限を受ける
+
+## GlobalPassiveSendDirectMessageCount
+
+DMをAPIで送った数のうち、相手からのDM受け取りがあったうえで送った数。集計が正しければ回数の制限は受けない
+
+## GlobalSendDirectMessageFromEgotterCount
+
+えごったーアカウントからDMをAPIで送った数。APIの制限は1000回/日。ただし、相手からのDM受信が事前にあった場合はカウントされない
+
+## GlobalActiveSendDirectMessageFromEgotterCount
+
+えごったーアカウントからDMをAPIで送った数のうち、相手からのDM受け取りがないまま送った数。集計が正しければ1000回/日で制限を受ける
+
+## GlobalPassiveSendDirectMessageFromEgotterCount
+
+えごったーアカウントからDMをAPIで送った数のうち、相手からのDM受け取りがあったうえで送った数。集計が正しければ回数の制限は受けない
