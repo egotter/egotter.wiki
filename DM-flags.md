@@ -1,18 +1,18 @@
 ## GlobalTotalDirectMessageSentFlag
 
-えごったーからDMを送ったIDのリスト。Webhookイベントがあったものをすべて含む
+えごったーからDMを送ったIDのリスト。Webhookイベントがあったものをすべて含む。重複を含まないため、実際の送信数よりも少なくなる。
 
 ## GlobalTotalDirectMessageReceivedFlag
 
-えごったーへDMを送ったIDのリスト。Webhookイベントがあったものをすべて含む
+えごったーへDMを送ったIDのリスト。Webhookイベントがあったものをすべて含む。重複を含まないため、実際の受信数よりも少なくなる。
 
 ## GlobalDirectMessageSentFlag
 
-えごったーからDMを送ったIDのリスト。API経由でないと判断したもののみをカウント（= APIを消費しない数）
+えごったーからDMを送ったIDのリスト。API経由でないと判断したもののみをカウント（= APIを消費しない数）。重複を含まないため、実際の送信数よりも少なくなる。
 
 ## GlobalDirectMessageReceivedFlag
 
-えごったーへDMを送ったIDのリスト。API経由でないと判断したもののみをカウント（= APIを消費しない数）
+えごったーへDMを送ったIDのリスト。API経由でないと判断したもののみをカウント（= APIを消費しない数）。重複を含まないため、実際の受信数よりも少なくなる。
 
 ## GlobalSendDirectMessageCount
 
