@@ -13,9 +13,9 @@ sudo rm -rf /var/log/nginx/error.log-*
 sudo cp /dev/null /var/log/nginx/access.log
 sudo cp /dev/null /var/log/nginx/error.log
 
-rm log/*
+rm -f log/*
 rm -rf tmp/cache
-sudo rm tmp/pids/*
+sudo rm -f tmp/pids/*
 
 git pull origin master
 bundle install --path .bundle --without test development
