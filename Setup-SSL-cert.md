@@ -22,3 +22,10 @@ rm -rf /opt/eff.org/certbot/
 - [Install certbot-auto](https://qiita.com/MashMorgan/items/56498f276c54406b1928)
 - [About ELB and SSL cert](https://qiita.com/hidekuro/items/482520f220a305dc147b)
 - [Replace the SSL Certificate for Your Classic Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/classic/elb-update-ssl-cert.html)
+
+## virtualenv: error: unrecognized arguments: --no-site-packages
+
+```
+pip uninstall virtualenv
+pip install virtualenv==16.7.9
+```
