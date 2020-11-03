@@ -1,16 +1,16 @@
 In monitor.rb:
 
 ```ruby
-  def mon_synchronize
-    # Prevent interrupt on handling interrupts; for example timeout errors
-    # it may break locking state.
-    Thread.handle_interrupt(EXCEPTION_NEVER){ mon_enter }
-    begin
-      yield
-    ensure
-      Thread.handle_interrupt(EXCEPTION_NEVER){ mon_exit }
-    end
+def mon_synchronize
+  # Prevent interrupt on handling interrupts; for example timeout errors
+  # it may break locking state.
+  Thread.handle_interrupt(EXCEPTION_NEVER){ mon_enter }
+  begin
+    yield
+  ensure
+    Thread.handle_interrupt(EXCEPTION_NEVER){ mon_exit }
   end
+end
 ```
 
 In logger.rb:
