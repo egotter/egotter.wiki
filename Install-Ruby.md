@@ -1,9 +1,9 @@
-Install ruby 2.6.4:
+Install ruby 2.7.2:
 
 ```
-wget http://cache.ruby-lang.org/pub/ruby/2.6/ruby-2.6.4.tar.gz
-tar xvfz ruby-2.6.4.tar.gz
-cd ruby-2.6.4
+wget http://cache.ruby-lang.org/pub/ruby/2.7/ruby-2.7.2.tar.gz
+tar xvfz ruby-2.7.2.tar.gz
+cd ruby-2.7.2
 ./configure && make && sudo make install
 ```
 
