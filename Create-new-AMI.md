@@ -1,3 +1,8 @@
+# TODO
+
+- Add "cd /var/egotter"
+- Remove ruby-2.6.4
+
 ```
 sudo yum update -y
 sudo yum clean all
