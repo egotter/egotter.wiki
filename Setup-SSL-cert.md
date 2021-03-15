@@ -1,3 +1,16 @@
+**Update 2021/03/16**
+
+https://certbot.eff.org/lets-encrypt/otherpip-nginx
+
+```
+yum install -y augeas-libs
+python3 -m venv /opt/certbot/
+/opt/certbot/bin/pip install --upgrade pip
+/opt/certbot/bin/pip install certbot certbot-nginx
+ln -s /opt/certbot/bin/certbot /usr/bin/certbot
+certbot certonly --nginx
+```
+
 **NOTICE: Run this script on web instances**
 
 ```
