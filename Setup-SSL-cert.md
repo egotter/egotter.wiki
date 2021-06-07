@@ -11,6 +11,10 @@ ln -s /opt/certbot/bin/certbot /usr/bin/certbot
 certbot certonly --nginx
 ```
 
+----
+
+**Outdated**
+
 **NOTICE: Run this script on web instances**
 
 ```
