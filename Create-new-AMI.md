@@ -3,6 +3,7 @@
 - Add "cd /var/egotter"
 - Remove ruby-2.6.4
 - sudo stop amazon-ssm-agent && sudo yum erase amazon-ssm-agent -y
+- yarn install
 
 ## Script
 
