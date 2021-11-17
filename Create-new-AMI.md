@@ -28,6 +28,8 @@ sudo rm -f tmp/pids/*
 git pull origin master
 bundle install --path .bundle --without test development
 bundle clean
+
+rm -rf node_modules
 RAILS_ENV=production bundle exec rake assets:precompile assets:sync:download
 
 # Cleanup /etc/fstab
