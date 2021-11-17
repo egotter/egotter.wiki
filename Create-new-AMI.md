@@ -32,5 +32,5 @@ bundle clean
 rm -rf node_modules
 RAILS_ENV=production bundle exec rake assets:precompile assets:sync:download
 
-# Cleanup /etc/fstab
+# REMOVE -> Cleanup /etc/fstab
 ```
