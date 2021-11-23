@@ -34,6 +34,7 @@ bundle clean
 rm -rf node_modules
 RAILS_ENV=production bundle exec rake assets:precompile assets:upload assets:download
 
+# Update neologd if needed
 # Update crontab if needed
 # Updata bashrc if needed
 # Not needed: -> Cleanup /etc/fstab
