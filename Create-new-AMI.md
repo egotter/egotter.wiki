@@ -18,8 +18,19 @@ sudo rm -rf /var/lib/cloud/instances/*
 
 sudo rm -rf /var/log/nginx/access.log-*
 sudo rm -rf /var/log/nginx/error.log-*
+
+sudo service nginx stop
 sudo cp /dev/null /var/log/nginx/access.log
 sudo cp /dev/null /var/log/nginx/error.log
+
+sudo stop datadog-agent
+sudo cp /dev/null /var/log/datadog/agent.log
+sudo cp /dev/null /var/log/datadog/errors.log
+sudo cp /dev/null /var/log/datadog/process-agent.log
+sudo cp /dev/null /var/log/datadog/process-errors.log
+sudo cp /dev/null /var/log/datadog/security-errors.log
+sudo cp /dev/null /var/log/datadog/trace-agent.log
+sudo cp /dev/null /var/log/datadog/trace-errors.log
 
 rm -f log/*
 rm -rf tmp/cache
