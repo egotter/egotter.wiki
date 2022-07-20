@@ -13,6 +13,7 @@ sudo yum clean all
 # Install apps
 
 sudo cp /dev/null /var/log/cloud-init-output.log
+sudo cp /dev/null /opt/aws/amazon-cloudwatch-agent/logs/amazon-cloudwatch-agent.log
 sudo rm -rf /var/log/amazon/ssm/*
 sudo rm -rf /var/lib/cloud/instances/*
 
