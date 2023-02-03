@@ -16,6 +16,7 @@ sudo cp /dev/null /var/log/cloud-init-output.log
 sudo cp /dev/null /opt/aws/amazon-cloudwatch-agent/logs/amazon-cloudwatch-agent.log
 sudo rm -rf /var/log/amazon/ssm/*
 sudo rm -rf /var/lib/cloud/instances/*
+sudo rm -rf /var/tmp/aws-mon/instance-id # Cache of mon-put-instance-data.pl
 
 sudo rm -rf /var/log/nginx/access.log-*
 sudo rm -rf /var/log/nginx/error.log-*
