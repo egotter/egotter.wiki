@@ -1,3 +1,18 @@
+**Update 2023/07/09**
+
+https://certbot.eff.org/lets-encrypt/otherpip-nginx
+
+```
+yum install -y augeas-libs
+yum install -y python38 python38-devel
+python3 -m pip install --upgrade pip
+# python3 -m ensurepip --upgrade
+pip install urllib3==1.26.6
+/usr/local/bin/certbot certonly --nginx
+```
+
+----
+
 **Update 2021/03/16**
 
 https://certbot.eff.org/lets-encrypt/otherpip-nginx
