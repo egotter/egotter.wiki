@@ -8,6 +8,7 @@ yum install -y python38 python38-devel
 python3 -m pip install --upgrade pip
 # python3 -m ensurepip --upgrade
 pip install urllib3==1.26.6
+pip install certbot certbot-nginx
 /usr/local/bin/certbot certonly --nginx
 ```
 
